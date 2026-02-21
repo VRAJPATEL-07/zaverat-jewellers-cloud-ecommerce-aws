@@ -1,94 +1,74 @@
-# 💎 Zaverat Jewellers – AWS Cloud E-Commerce Website
+# 💎 Zaverat Jewellers – Cloud E-Commerce Application (AWS)
 
-## 📌 Project Overview
+## 📌 Project Title
+Zaverat Jewellers Cloud-Based E-Commerce System
 
-Zaverat Jewellers is a premium cloud-based jewellery e-commerce website developed using Amazon Web Services (AWS).
+---
 
-The project demonstrates how a traditional jewellery business can transition into a scalable and secure online platform using modern cloud technologies.
+## 📖 Project Overview
 
-This application is fully serverless and optimized for AWS Free Tier usage.
+Zaverat Jewellers is a premium jewellery e-commerce platform developed using Amazon Web Services (AWS).  
+
+The project demonstrates how a traditional jewellery business can migrate to a scalable and secure cloud-based infrastructure using serverless architecture.
+
+This application is designed and deployed using AWS Free Tier services.
 
 ---
 
 ## 🎯 Business Objective
 
-The primary objective of Zaverat Jewellers is:
+The objective of this project is:
 
-- To establish a strong online presence
-- To increase customer reach beyond physical store limits
-- To enhance brand reputation with a professional digital platform
-- To securely manage products and customer orders using cloud infrastructure
+- To build an online jewellery store
+- To increase business reach through digital presence
+- To manage products and orders securely in cloud
+- To create a professional brand image
 
 ---
 
-## 🏗️ Architecture Overview
+## 🏗️ Cloud Architecture
 
-The application follows a serverless architecture:
+The application follows a serverless cloud architecture:
 
-- Static Website Hosting using Amazon S3
-- Global Content Delivery using Amazon CloudFront
-- Backend processing using AWS Lambda
-- REST APIs using Amazon API Gateway
-- NoSQL Database using Amazon DynamoDB
-- Authentication using Amazon Cognito
+- Amazon S3 – Static website hosting
+- Amazon CloudFront – Content delivery & HTTPS
+- AWS Lambda – Backend business logic
+- Amazon API Gateway – REST API management
+- Amazon DynamoDB – NoSQL database
+- Amazon Cognito – Authentication & authorization
 
-This architecture ensures:
+---
 
-- High scalability
-- High availability
-- Secure API access
-- Low operational cost
-- Easy maintenance
+## 🔁 Application Workflow
+
+1. User accesses website via CloudFront.
+2. Static files are served from S3.
+3. Frontend sends API request to API Gateway.
+4. API Gateway triggers Lambda functions.
+5. Lambda interacts with DynamoDB.
+6. Data is returned as JSON response.
+7. Website dynamically displays products & orders.
 
 ---
 
 ## 🛠️ AWS Services Used
 
-### 1️⃣ Amazon S3
-Hosts static frontend files including:
-- HTML
-- CSS
-- JavaScript
-- Product Images
-
-### 2️⃣ Amazon CloudFront
-Used as a CDN to deliver website content globally with low latency and HTTPS security.
-
-### 3️⃣ AWS Lambda
-Serverless compute service used to:
-- Fetch products
-- Add new products
-- Place orders
-- Retrieve orders
-- Generate invoices
-
-### 4️⃣ Amazon API Gateway
-Creates RESTful APIs to connect frontend with backend Lambda functions.
-
-### 5️⃣ Amazon DynamoDB
-NoSQL database used to store:
-- Products data
-- Orders data
-
-### 6️⃣ Amazon Cognito
-Handles user authentication and secures API endpoints using JWT authorization.
+- Amazon S3
+- Amazon CloudFront
+- AWS Lambda
+- Amazon API Gateway
+- Amazon DynamoDB
+- Amazon Cognito
+- IAM Roles & Policies
 
 ---
 
 ## 📂 Project Structure
-zaverat-jewellers-aws-cloud-ecommerce/
-
+zaverat-jewellers-cloud-ecommerce-aws/
+│
 ├── 1_documentation/
 ├── 2_frontend/
-│ ├── index.html
-│ ├── products.html
-│ ├── cart.html
-│ ├── admin.html
-│ ├── css/
-│ ├── js/
-│ └── images/
 ├── 3_backend/
-│ └── lambda_functions/
 ├── 4_database/
 ├── 5_architecture/
 └── README.md
@@ -97,73 +77,29 @@ zaverat-jewellers-aws-cloud-ecommerce/
 
 ## 💡 Key Features
 
-✔ Premium professional jewellery website UI  
-✔ Dynamic product listing from DynamoDB  
-✔ Serverless backend architecture  
+✔ Dynamic product listing  
+✔ Order placement system  
+✔ Serverless backend  
 ✔ Secure REST APIs  
-✔ Cognito-based authentication  
-✔ CloudFront HTTPS distribution  
+✔ Cloud-based NoSQL database  
+✔ CDN-enabled global access  
 ✔ Free Tier optimized deployment  
 
 ---
 
 ## 🔐 Security Implementation
 
-- API secured with Cognito Authorizer
-- IAM roles assigned to Lambda functions
-- Controlled S3 bucket policies
-- HTTPS enabled via CloudFront
-- JWT-based authentication for protected endpoints
+- Cognito-based API authorization
+- IAM role-based Lambda permissions
+- Secure S3 bucket policies
+- HTTPS distribution using CloudFront
 
 ---
 
-## 🚀 Application Workflow
+## 💰 Cost Optimization
 
-1. User accesses website through CloudFront URL.
-2. Frontend loads from Amazon S3.
-3. API requests are sent to API Gateway.
-4. API Gateway triggers respective Lambda functions.
-5. Lambda interacts with DynamoDB.
-6. JSON response is returned to frontend.
-7. Products and orders are dynamically displayed.
-
----
-
-## 💰 Cost Optimization Strategy
-
-The project uses AWS Free Tier services:
-
-- Amazon S3 Free Tier
-- AWS Lambda Free Tier
-- DynamoDB Free Tier capacity
-- API Gateway Free Tier limits
-- CloudFront within Free Tier usage
-
-All resources can be deleted after submission to prevent billing.
-
----
-
-## 🧪 Testing & Validation
-
-The system was tested for:
-
-- Product listing functionality
-- Order placement
-- API connectivity
-- Authentication security
-- Static hosting
-- CDN performance
-
----
-
-## 📈 Future Enhancements
-
-- Online payment gateway integration
-- Advanced admin dashboard
-- Product filtering & search
-- Email notifications
-- PDF invoice generation
-- CI/CD automation pipeline
+All services used are within AWS Free Tier limits.  
+Resources can be deleted after project completion to avoid billing.
 
 ---
 
@@ -171,15 +107,11 @@ The system was tested for:
 
 Name: [Your Name]  
 Course: Cloud Computing  
-Project Type: Practical CIE Submission  
+Project Type: Practical CIE  
 Year: 2026  
 
 ---
 
 ## 📌 Conclusion
 
-Zaverat Jewellers demonstrates how cloud computing services can be effectively used to design, deploy, and manage a secure and scalable e-commerce application using AWS.
-
-This project showcases practical implementation of serverless architecture and managed cloud services in a real-world business scenario.
-
----
+This project demonstrates practical implementation of cloud computing concepts using AWS services to build a scalable and secure e-commerce platform for Zaverat Jewellers.
