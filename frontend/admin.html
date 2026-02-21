@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel - Royal Jewellers</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ROYAL JEWELLERS - Admin</div>
+</header>
+
+<section class="admin-section">
+    <h2>Add New Product</h2>
+
+    <input type="text" id="product_name" placeholder="Product Name">
+    <input type="text" id="category" placeholder="Category">
+    <input type="number" id="price" placeholder="Price">
+    <input type="text" id="description" placeholder="Description">
+    <input type="text" id="image_url" placeholder="Image URL (images/gold.jpg)">
+    <input type="number" id="stock" placeholder="Stock">
+
+    <button onclick="addProduct()">Add Product</button>
+</section>
+
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+
+</body>
+</html>

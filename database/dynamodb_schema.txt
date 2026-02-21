@@ -1,0 +1,20 @@
+Table: Products
+Partition Key: product_id (String)
+
+Attributes:
+- product_name
+- category
+- price
+- description
+- image_url
+- stock
+
+-----------------------------------
+
+Table: Orders
+Partition Key: order_id (String)
+
+Attributes:
+- product_id
+- quantity
+- order_date
